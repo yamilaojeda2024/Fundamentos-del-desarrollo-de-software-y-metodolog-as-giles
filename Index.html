@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GIT, GITHUB, CI/CD Y TRELLO EN TRABAJO COLABORATIVO</title>
+
+  <!-- Fuentes e íconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/your_kit_id.js" crossorigin="anonymous"></script>
+  <!-- Si no tenés FontAwesome kit, podes reemplazar el script por:
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  -->
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <!-- Header -->
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="#">GIT • GITHUB</a>
+    <ul class="nav-links">
+      <li><a href="#git">Git</a></li>
+      <li><a href="#github">GitHub</a></li>
+      <li><a href="#cicd">CI/CD</a></li>
+      <li><a href="#trello">Trello</a></li>
+      <li><a href="#actividad">Actividad</a></li>
+    </ul>
+    <button class="cta" id="cta-open">Ver video</button>
+    <button class="nav-toggle" aria-label="abrir menú">☰</button>
+  </nav>
+
+  <div class="hero container">
+    <div class="hero-left">
+      <h1>GIT, GITHUB, CI/CD Y TRELLO<br><span class="accent">EN TRABAJO COLABORATIVO</span></h1>
+      <p class="lead">Control de versiones, colaboración, automatización y organización de tareas — todo explicado con ejemplos y flujo CI/CD.</p>
+      <div class="hero-cta">
+        <a href="#carrusel" class="btn btn-primary">Explorar contenidos</a>
+
+      </ul>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Carrusel -->
+  <section id="carrusel" class="container section">
+    <h2 class="section-title">Conceptos clave</h2>
+    <div class="carousel">
+      <button class="carousel-btn prev" aria-label="anterior">‹</button>
+      <div class="carousel-track">
+        <!-- Card 1: Git -->
+        <article class="card" id="git">
+          <div class="card-icon"><i class="fas fa-git-alt"></i></div>
+          <h3>Git</h3>
+          <p> Sistema de control de versiones distribuido. Registra cambios, permite ramas y volver a versiones previas.</p>
+          <ul class="card-list">
+            <li><strong>git init</strong> - iniciar repositorio</li>
+            <li><strong>git add</strong> / <strong>git commit</strong></li>
+            <li>Estados: working, staged, repository</li>
+          </ul>
+        </article>
+
+        <!-- Card 2: GitHub -->
+        <article class="card" id="github">
+          <div class="card-icon"><i class="fab fa-github"></i></div>
+          <h3>GitHub</h3>
+          <p>Plataforma para alojar repositorios, revisar código con pull requests y organizar trabajo con issues y projects.</p>
+          <ul class="card-list">
+            <li>Repositorios públicos/privados</li>
+            <li>Pull Requests, Issues, Actions</li>
+            <li>Portafolio profesional</li>
+          </ul>
+        </article>
+
+        <!-- Card 3: CI/CD -->
+        <article class="card" id="cicd">
+          <div class="card-icon"><i class="fas fa-cogs"></i></div>
+          <h3>CI/CD</h3>
+          <p>Automatiza build, test y deploy para integrar cambios con rapidez y calidad.</p>
+          <ul class="card-list">
+            <li>Pipeline: build → test → merge → deploy</li>
+            <li>Reducir errores, acelerar ciclos</li>
+            <li>GitHub Actions, GitLab CI, Jenkins</li>
+          </ul>
+        </article>
+
+        <!-- Card 4: Trello -->
+        <article class="card" id="trello">
+          <div class="card-icon"><i class="fas fa-table"></i></div>
+          <h3>Trello</h3>
+          <p>Tablero Kanban para visualizar tareas y estados: To Do, In Progress, Done.</p>
+          <ul class="card-list">
+            <li>Organización visual</li>
+            <li>Asignación por tarjetas</li>
+            <li>Integración con repositorios</li>
+          </ul>
+        </article>
+
+        <!-- Card 5: Actividad grupal -->
+        <article class="card" id="actividad">
+          <div class="card-icon"><i class="fas fa-users"></i></div>
+          <h3>Actividad grupal</h3>
+          <p>Iniciar el Parcial 2: armar repositorio, ramas, PR y pipeline; coordinar tareas en Trello.</p>
+          <ol class="card-list">
+            <li>Crear repo y rama</li>
+            <li>Implementar feature y tests</li>
+            <li>Crear PR y activar pipeline</li>
+          </ol>
+        </article>
+      </div>
+      <button class="carousel-btn next" aria-label="siguiente">›</button>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section class="container section video-section" id="video-embed">
+    <h2 class="section-title">Video explicativo</h2>
+    <div class="video-wrap">
+      <!-- Video embebido de YouTube (link de tu presentación) -->
+      <iframe width="100%" height="420" src="https://www.youtube.com/embed/H2h_ew9dc_0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Resumen / Secciones detalladas -->
+  <section class="container section details">
+    <div class="grid">
+      <div class="detail">
+        <h3>Instalar Git</h3>
+        <p>Ir a <a href="https://git-scm.com/" target="_blank" rel="noopener">git-scm.com</a>, descargar según sistema operativo y verificar con <code>git --version</code>.</p>
+      </div>
+      <div class="detail">
+        <h3>Configurar usuario</h3>
+        <p>Definir autoría en la terminal:</p>
+        <pre><code>git config --global user.name "Nombre"
+git config --global user.email correo@ejemplo.com</code></pre>
+      </div>
+      <div class="detail">
+        <h3>Flujo básico</h3>
+        <p>Agregar y confirmar cambios:</p>
+        <pre><code>git add .
+git commit -m "Descripción"
+git push</code></pre>
+      </div>
+      <div class="detail">
+        <h3>Ramas y colaboración</h3>
+        <p>Crear y cambiar ramas: <code>git branch</code>, <code>git switch</code> o <code>git checkout -b</code>. Usar PRs para revisión.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Actividad propuesta -->
+  <section class="container section activity-proposal" id="actividad">
+    <h2 class="section-title">Consigna: Parcial 2</h2>
+    <p>Formar equipos, crear repositorio, diseñar Trello con columnas To Do / In Progress / Done, desarrollar feature, crear PR y configurar pipeline de CI para ejecutar tests automáticos.</p>
+    <a class="btn btn-primary" href="#carrusel">Comenzar actividad</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>GIT • GITHUB • CI/CD</h4>
+        <p>Unidad 3 — Desarrollo de Software. Segundo Cuatrimestre 2025.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Prof. Paola Antonetti / Yamila Ojeda</p>
+      </div>
+      <div class="credits">
+        <p>Desarrollado por <strong>Yamila Ojeda</strong></p>
+        <p class="muted">Bibliografía: León Quispe et al. (2023)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2025 — Todos los derechos reservados</small>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Simple carousel controls
+    (function() {
+      const track = document.querySelector('.carousel-track');
+      const prev = document.querySelector('.carousel-btn.prev');
+      const next = document.querySelector('.carousel-btn.next');
+      let index = 0;
+
+      const update = () => {
+        const cardWidth = track.querySelector('.card').getBoundingClientRect().width + 24; // gap
+        track.style.transform = 'translateX(' + (-index * cardWidth) + 'px)';
+      };
+
+      // responsive recalc
+      window.addEventListener('resize', update);
+
+      prev.addEventListener('click', () => {
+        index = Math.max(0, index - 1);
+        update();
+      });
+      next.addEventListener('click', () => {
+        const maxIndex = track.children.length - Math.floor((document.querySelector('.carousel').offsetWidth) / (track.querySelector('.card').offsetWidth + 24));
+        index = Math.min(maxIndex, index + 1);
+        update();
+      });
+
+      // swipe support (touch)
+      let startX = 0;
+      track.addEventListener('touchstart', e => startX = e.touches[0].clientX);
+      track.addEventListener('touchend', e => {
+        const diff = e.changedTouches[0].clientX - startX;
+        if (diff > 50) prev.click();
+        if (diff < -50) next.click();
+      });
+
+      // Smooth reveal on scroll (simple)
+      const reveals = document.querySelectorAll('.section, .card, .detail, .hero-left, .hero-right');
+      const revealOnScroll = () => {
+        const bottom = window.innerHeight * 0.85;
+        reveals.forEach(el => {
+          const top = el.getBoundingClientRect().top;
+          if (top < bottom) el.classList.add('reveal');
+        });
+      };
+      window.addEventListener('scroll', revealOnScroll);
+      revealOnScroll();
+
+      // Nav toggle for small screens
+      const navToggle = document.querySelector('.nav-toggle');
+      const navLinks = document.querySelector('.nav-links');
+      navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+      // CTA open video
+      document.getElementById('cta-open').addEventListener('click', () => {
+        const el = document.getElementById('video-embed');
+        el.scrollIntoView({behavior:'smooth'});
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
